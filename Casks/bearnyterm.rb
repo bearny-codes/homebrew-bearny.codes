@@ -1,6 +1,6 @@
 cask "bearnyterm" do
-  version "0.10.1"
-  sha256 "2c800b658724c8766351638ac17ca3e263c64eacd2aeb404a4434001e799dfa6"
+  version "0.11.0"
+  sha256 "5f74238ee3ad6e4a73dd1c32be26d879360bbb56294311f9dde02cea949f90a0"
 
   url "https://github.com/bearny-codes/homebrew-bearny.codes/releases/download/v#{version}/BearnyTerm.dmg"
   name "BearnyTerm"
